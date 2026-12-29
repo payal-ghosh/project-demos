@@ -29,7 +29,8 @@
 <body>
 <header>
   <h1>Four working prototypes</h1>
-  <p>Each video is a screen recording of the real application, about half a minute long and without sound.</p>
+  <p>Short, silent screen recordings of the four restyled applications.</p>
+  <p><small>Recordings and screenshots refreshed <time datetime="2026-12-29">29 December 2026</time>.</small></p>
   <p class="note">Every guest, order and campaign shown is made up. These are prototypes, and no business uses them. The source code is private.</p>
   <nav aria-label="Projects"><a href="#dinecast">DineCast</a><a href="#staydesk">StayDesk</a><a href="#campaignlens">CampaignLens</a><a href="#draftlane">DraftLane</a></nav>
 </header>
@@ -37,7 +38,7 @@
 <section id="dinecast">
   <h2>DineCast: restaurant demand forecasting</h2>
   <p>Estimates how many portions of each dish an outlet will sell on each of the next seven days.</p>
-  <video controls muted playsinline preload="none" poster="media/dinecast.jpg" src="media/dinecast.mp4" aria-label="DineCast screen recording: choosing an outlet and dish, the forecast chart, the daily portions and the method comparison"></video>
+  <video controls muted playsinline preload="none" poster="media/dinecast.jpg?v=202612290804" src="media/dinecast.mp4?v=202612290804" aria-label="DineCast screen recording: choosing an outlet and dish, the forecast chart, the daily portions and the method comparison"></video>
   <dl>
     <div><dt>Worth noticing</dt><dd>A machine-learning model is used only if it beats simply repeating last week, tested on weeks it had not seen.</dd></div>
     <div><dt>Built with</dt><dd>Python, pandas, scikit-learn, Streamlit</dd></div>
@@ -47,7 +48,7 @@
 <section id="staydesk">
   <h2>StayDesk: hotel front desk</h2>
   <p>Takes a guest from booking to checkout, with housekeeping, a folio and a manager's report.</p>
-  <video controls muted playsinline preload="none" poster="media/staydesk.jpg" src="media/staydesk.mp4" aria-label="StayDesk screen recording: check-in refused while the room is occupied, payment, checkout, cleaning, then a successful check-in"></video>
+  <video controls muted playsinline preload="none" poster="media/staydesk.jpg?v=202612290804" src="media/staydesk.mp4?v=202612290804" aria-label="StayDesk screen recording: check-in refused while the room is occupied, payment, checkout, cleaning, then a successful check-in"></video>
   <dl>
     <div><dt>Worth noticing</dt><dd>The database itself refuses a double booking, even when two people confirm the same room at once.</dd></div>
     <div><dt>Built with</dt><dd>Python, FastAPI, SQLite</dd></div>
@@ -57,7 +58,7 @@
 <section id="campaignlens">
   <h2>CampaignLens: marketing analytics</h2>
   <p>Compares campaigns by channel and audience, and flags days when spending jumped.</p>
-  <video controls muted playsinline preload="none" poster="media/campaignlens.jpg" src="media/campaignlens.mp4" aria-label="CampaignLens screen recording: totals, daily spend, comparison tables, spend alerts and filtering by channel"></video>
+  <video controls muted playsinline preload="none" poster="media/campaignlens.jpg?v=202612290804" src="media/campaignlens.mp4?v=202612290804" aria-label="CampaignLens screen recording: totals, daily spend, comparison tables, spend alerts and filtering by channel"></video>
   <dl>
     <div><dt>Worth noticing</dt><dd>The database, the Excel workbook and the report are checked against each other. <a href="campaign-report.html">Open the sample report</a>.</dd></div>
     <div><dt>Built with</dt><dd>Python, SQL (DuckDB), Excel, Streamlit</dd></div>
@@ -67,7 +68,7 @@
 <section id="draftlane">
   <h2>DraftLane: marketing draft review</h2>
   <p>Turns a campaign brief into draft copy that a second person must approve before it is saved.</p>
-  <video controls muted playsinline preload="none" poster="media/draftlane.jpg" src="media/draftlane.mp4" aria-label="DraftLane screen recording: an unsupported discount is refused, the text is corrected, and a separate reviewer approves it"></video>
+  <video controls muted playsinline preload="none" poster="media/draftlane.jpg?v=202612290804" src="media/draftlane.mp4?v=202612290804" aria-label="DraftLane screen recording: an unsupported discount is refused, the text is corrected, and a separate reviewer approves it"></video>
   <dl>
     <div><dt>Worth noticing</dt><dd>A number that is not in the approved facts stops the draft, and nobody can approve their own work.</dd></div>
     <div><dt>Built with</dt><dd>Python, FastAPI, Pydantic, SQLite</dd></div>
