@@ -4,10 +4,10 @@ Screen recordings of four working prototypes, refreshed 29 December 2026 with th
 
 | Project | What it does | Built with |
 |---|---|---|
-| **DineCast** | Forecasts restaurant portions for the next seven days | Python, scikit-learn, Streamlit |
-| **StayDesk** | Runs a small hotel's front desk, from booking to checkout | Python, FastAPI, SQLite |
-| **CampaignLens** | Compares marketing campaigns and flags spending jumps | Python, SQL, Excel, Streamlit |
-| **DraftLane** | Checks marketing drafts and requires a second person's approval | Python, FastAPI, SQLite |
+| **[DineCast](https://payal-ghosh.github.io/project-demos/#dinecast)** | Forecasts restaurant portions for the next seven days | Python, scikit-learn, Streamlit |
+| **[StayDesk](https://payal-ghosh.github.io/project-demos/#staydesk)** | Runs a small hotel's front desk, from booking to checkout | Python, FastAPI, SQLite |
+| **[CampaignLens](https://payal-ghosh.github.io/project-demos/#campaignlens)** | Compares marketing campaigns and flags spending jumps | Python, SQL, Excel, Streamlit |
+| **[DraftLane](https://payal-ghosh.github.io/project-demos/#draftlane)** | Checks marketing drafts and requires a second person's approval | Python, FastAPI, SQLite |
 
 ![CampaignLens with simulated data](media/campaignlens.jpg?v=202612290804)
 

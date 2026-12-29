@@ -31,7 +31,7 @@
   <h1>Four working prototypes</h1>
   <p>Short, silent screen recordings of the four restyled applications.</p>
   <p><small>Recordings and screenshots refreshed <time datetime="2026-12-29">29 December 2026</time>.</small></p>
-  <p class="note">Every guest, order and campaign shown is made up. These are prototypes, and no business uses them. The source code is private.</p>
+  <p class="note">Every guest, order and campaign shown is made up. These are prototypes, and no business uses them.</p>
   <nav aria-label="Projects"><a href="#dinecast">DineCast</a><a href="#staydesk">StayDesk</a><a href="#campaignlens">CampaignLens</a><a href="#draftlane">DraftLane</a></nav>
 </header>
 <main>
@@ -41,7 +41,7 @@
   <video controls muted playsinline preload="none" poster="media/dinecast.jpg?v=202612290804" src="media/dinecast.mp4?v=202612290804" aria-label="DineCast screen recording: choosing an outlet and dish, the forecast chart, the daily portions and the method comparison"></video>
   <dl>
     <div><dt>Worth noticing</dt><dd>A machine-learning model is used only if it beats simply repeating last week, tested on weeks it had not seen.</dd></div>
-    <div><dt>Built with</dt><dd>Python, pandas, scikit-learn, Streamlit</dd></div>
+    <div><dt>Built with</dt><dd>Python, pandas, scikit-learn, Streamlit. <a href="https://github.com/payal-ghosh/dinecast-restaurant-demand-forecasting">DineCast code</a></dd></div>
     <div><dt>Limits</dt><dd>Forecasts orders, not demand hidden by stockouts. No holidays or weather.</dd></div>
   </dl>
 </section>
@@ -51,7 +51,7 @@
   <video controls muted playsinline preload="none" poster="media/staydesk.jpg?v=202612290804" src="media/staydesk.mp4?v=202612290804" aria-label="StayDesk screen recording: check-in refused while the room is occupied, payment, checkout, cleaning, then a successful check-in"></video>
   <dl>
     <div><dt>Worth noticing</dt><dd>The database itself refuses a double booking, even when two people confirm the same room at once.</dd></div>
-    <div><dt>Built with</dt><dd>Python, FastAPI, SQLite</dd></div>
+    <div><dt>Built with</dt><dd>Python, FastAPI, SQLite. <a href="https://github.com/payal-ghosh/staydesk-hotel-front-desk">StayDesk code</a></dd></div>
     <div><dt>Limits</dt><dd>One property and one room per booking. Receipts are simulated.</dd></div>
   </dl>
 </section>
@@ -61,7 +61,7 @@
   <video controls muted playsinline preload="none" poster="media/campaignlens.jpg?v=202612290804" src="media/campaignlens.mp4?v=202612290804" aria-label="CampaignLens screen recording: totals, daily spend, comparison tables, spend alerts and filtering by channel"></video>
   <dl>
     <div><dt>Worth noticing</dt><dd>The database, the Excel workbook and the report are checked against each other. <a href="campaign-report.html">Open the sample report</a>.</dd></div>
-    <div><dt>Built with</dt><dd>Python, SQL (DuckDB), Excel, Streamlit</dd></div>
+    <div><dt>Built with</dt><dd>Python, SQL (DuckDB), Excel, Streamlit. <a href="https://github.com/payal-ghosh/campaignlens-marketing-analytics">CampaignLens code</a></dd></div>
     <div><dt>Limits</dt><dd>Compares results but does not prove what caused them. No Power BI version yet.</dd></div>
   </dl>
 </section>
@@ -71,13 +71,13 @@
   <video controls muted playsinline preload="none" poster="media/draftlane.jpg?v=202612290804" src="media/draftlane.mp4?v=202612290804" aria-label="DraftLane screen recording: an unsupported discount is refused, the text is corrected, and a separate reviewer approves it"></video>
   <dl>
     <div><dt>Worth noticing</dt><dd>A number that is not in the approved facts stops the draft, and nobody can approve their own work.</dd></div>
-    <div><dt>Built with</dt><dd>Python, FastAPI, Pydantic, SQLite</dd></div>
+    <div><dt>Built with</dt><dd>Python, FastAPI, Pydantic, SQLite. <a href="https://github.com/payal-ghosh/draftlane-marketing-automation">DraftLane code</a></dd></div>
     <div><dt>Limits</dt><dd>Drafts come from a stand-in, not an AI model. Nothing is posted or sent.</dd></div>
   </dl>
 </section>
 </main>
 <footer>
-  <p>Built with AI assistance. To discuss a project or ask to see its code, get in touch through <a href="https://github.com/payal-ghosh">github.com/payal-ghosh</a>.</p>
+  <p>Built with AI assistance. To discuss a project, get in touch through <a href="https://github.com/payal-ghosh">github.com/payal-ghosh</a>.</p>
   <p>© 2026 payal-ghosh. All rights reserved.</p>
 </footer>
 </body>
